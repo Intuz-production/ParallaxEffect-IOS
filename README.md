@@ -1,4 +1,7 @@
-<h1>Introduction</h1>
+## About Intuz
+This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in [iOS app development](https://www.intuz.com/ios-development)
+and [mobile app development](https://www.intuz.com/custom-app-development).
+<br><br>
 INTUZ is presenting a Parallax Effect in header inside your Native iOS-based application. Parallax Effect is a simple component. You will get a collapsable or stretchable header effect in native iOS based application.
 
 <br/><br/>
